@@ -164,14 +164,6 @@ Create a basic incident plan. Identify who can secure a compromised account, who
 
 Never ask customers to disable security protections, install unknown software, or provide passwords to an unverified person. For troubleshooting, request only relevant details such as device type, application version, and a description of the error. Remove unnecessary diagnostic information from support records.
 
-## Handle Payments and Records
-
-Choose a payment method that supports your location, provides clear receipts, and explains dispute and refund procedures. Present the total amount and billing frequency before payment. For recurring subscriptions, make renewal terms explicit and obtain any consent required by local law.
-
-Keep orderly records of orders, invoices, processor fees, refunds, provider charges, and cancellations. Reconcile them with bank and processor statements on a regular schedule. Limit access to financial records and retain them according to accounting and tax rules.
-
-Create a fair process for failed payments. Notify customers respectfully, explain how to update details through the secure processor, and avoid unauthorized repeated charges. Handle duplicate or mistaken payments promptly. A transparent billing experience builds more trust than aggressive collection practices.
-
 ## Market the Business Honestly
 
 ### Use Accurate Descriptions
@@ -214,30 +206,6 @@ Set response targets that match the size of the business. Distinguish an acknowl
 
 Prepare short help articles for repeated topics such as activation, supported devices, connection checks, billing dates, and cancellation. Review them regularly and remove obsolete steps. Self-service material should reduce customer effort, not replace a response to a genuine problem.
 
-## Manage Outages and Service Changes
-
-The provider controls much of the service, but the reseller still has a responsibility to communicate. When an outage is reported, determine whether it affects one customer or many, check confirmed provider updates, and avoid guessing about the cause. Share only information that is useful and verified.
-
-Tell affected customers what is known, what remains uncertain, and when they can expect another update. Do not promise a restoration time unless the provider supplies a reliable estimate. Record the incident, duration, impact, provider response, and any remedy available under the agreement.
-
-For planned maintenance, communicate timing and expected impact in advance where possible. If a channel or feature is removed, update the offer and explain the change to affected customers. Review whether customers are entitled to cancellation, a refund, or another remedy under the agreement and applicable law.
-
-## Measure Business Health
-
-Track a small set of useful measures: activation time, first-response time, resolution time, repeat contacts, refund rate, cancellation reasons, payment failures, provider incidents, and contribution per customer. Review trends monthly and investigate meaningful changes.
-
-Interpret metrics carefully. Lower support volume might mean the service improved, or it might mean customers cannot reach you. High retention might be positive, but not if customers are unable to cancel. Pair numbers with customer feedback and periodic reviews of actual cases.
-
-Set thresholds that prompt action. Repeated activation delays might trigger a provider review; rising refund requests might reveal unclear advertising or service issues. Record what you changed and whether it helped. Do not use customer information for unrelated profiling or marketing without an appropriate basis and any required consent.
-
-## Manage Risk and Plan for Continuity
-
-Identify risks before they become emergencies. Common risks include loss of provider authorization, prolonged outages, payment processor restrictions, unexpected fee changes, account compromise, customer disputes, and regulatory changes. For each risk, name an owner, an early warning sign, and a practical response.
-
-Do not rely on one informal contact at the provider. Keep approved business contacts and copies of key agreements in a secure place. Know how to pause sales if rights become uncertain or service quality falls below an acceptable level. Avoid taking long-term payments if you cannot reasonably meet the future obligation.
-
-Prepare an orderly exit plan. Determine how to stop new sales, inform customers, process required refunds, handle final provider charges, and securely retain or delete records. If the provider terminates service, communicate promptly. Do not redirect customers to an unverified replacement simply to preserve revenue.
-
 ## Scale Carefully
 
 Growth increases customer questions, billing events, records, and possible complaints. Before increasing marketing, confirm that provider capacity, support coverage, account controls, and cash reserves can handle the additional load. Test a small increase and review the results before taking another step.
@@ -267,19 +235,6 @@ At month end, compare actual costs and support time with your assumptions. Discu
 ### Before Expanding
 
 Confirm that early customers receive the promised service and unresolved problems are manageable. Update forecasts with real data. Increase capacity or marketing gradually, and pause expansion if authorization, reliability, support, or cash flow becomes uncertain.
-
-## Common Mistakes to Avoid
-
-- Choosing a provider based only on low price or a large advertised catalog.
-- Selling before confirming rights, territory, and permissions in writing.
-- Guaranteeing uptime, content, or performance you cannot control.
-- Hiding renewal terms, cancellation steps, fees, or the provider's identity.
-- Storing unnecessary personal or payment information in unsecured files.
-- Ignoring complaints, outages, refund requests, or repeated activation failures.
-- Expanding before support capacity and provider reliability are demonstrated.
-- Treating a sales representative's statement as a substitute for the agreement.
-
-These mistakes can lead to lost revenue, customer harm, disputes, or abrupt interruption. A checklist and a brief pause before major decisions can prevent many avoidable problems.
 
 ## Conclusion
 
