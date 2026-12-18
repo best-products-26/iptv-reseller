@@ -8,6 +8,12 @@ A sustainable reseller business starts with one essential requirement: the servi
 
 This guide covers provider evaluation, business planning, customer service, privacy, and responsible growth. It offers general educational information, not legal, tax, or financial advice. Requirements differ by location, so seek qualified local advice where needed.
 
+## Explore More
+
+- **[📡 Explore OTT options →](https://iptvtech.org/ott)**
+- **[📺 Compare IPTV picks →](https://iptvtech.org/best-iptv)**
+- **[🔎 Learn about IPTV →](https://iptvtech.org/iptv)**
+
 ## Understand the Reseller Model
 
 ### The Reseller's Role
